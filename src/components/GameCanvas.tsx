@@ -70,7 +70,7 @@ export function GameCanvas({ onEngineReady }: Props) {
         ref={canvasRef}
         width={GAME_WIDTH}
         height={GAME_HEIGHT}
-        className="w-full h-full object-contain block bg-black shadow-inner"
+        className="w-full h-full object-contain block bg-green-900 shadow-inner"
         style={{ imageRendering: 'auto' }}
       />
       

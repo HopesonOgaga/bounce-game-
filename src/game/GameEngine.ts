@@ -239,8 +239,8 @@ export class GameEngine {
 
   render() {
     // 0 = sky, 1 = mines, 2 = factory, 3 = boss
-    let topColor = '#55bbee';
-    let bottomColor = '#ffffff';
+    let topColor = '#16a34a';
+    let bottomColor = '#dcfce7';
 
     if (this.currentLevelIdx === 1) {
       topColor = '#3e2723';
